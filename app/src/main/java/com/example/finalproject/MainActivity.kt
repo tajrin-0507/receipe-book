@@ -1,6 +1,5 @@
 package com.example.finalproject
 
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
@@ -9,7 +8,6 @@ import androidx.activity.result.contract.ActivityResultContracts
 import androidx.lifecycle.ViewModelProvider
 import androidx.recyclerview.widget.LinearLayoutManager
 import com.example.finalproject.databinding.ActivityMainBinding
-import kotlin.jvm.java
 
 class MainActivity : AppCompatActivity() {
 
@@ -23,9 +21,7 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        viewModel = ViewModelProvider(this).get(
-            RecipeViewModel::class.java
-        )
+        viewModel = ViewModelProvider(this)[RecipeViewModel::class.java]
 
         adapter = RecipeAdapter(emptyList()) { recipe ->
 
@@ -53,7 +49,7 @@ class MainActivity : AppCompatActivity() {
             ActivityResultContracts.StartActivityForResult()
         ) { result: ActivityResult ->
 
-            if (result.resultCode == Activity.RESULT_OK) {
+            if (result.resultCode == RESULT_OK) {
 
                 val data = result.data
 

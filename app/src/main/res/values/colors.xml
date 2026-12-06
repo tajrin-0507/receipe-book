@@ -2,4 +2,22 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Background colors -->
+    <color name="background">#FAF7F0</color>
+    <color name="card_background">#FFFFFF</color>
+
+    <!-- Blue palette -->
+    <color name="primary">#4996CA</color>
+    <color name="primary_dark">#2875A8</color>
+    <color name="light_blue">#DCEAF2</color>
+    <color name="powder_blue">#B8D5E8</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#333333</color>
+    <color name="text_secondary">#666666</color>
+
+    <!-- Neutral colors -->
+    <color name="warm_beige">#E8DFD2</color>
+    <color name="soft_taupe">#B8A99A</color>
 </resources>
