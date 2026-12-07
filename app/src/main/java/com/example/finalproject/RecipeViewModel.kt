@@ -24,11 +24,11 @@ class RecipeViewModel : ViewModel() {
 
         recipeList.add(
             Recipe(
-                "Creamy Pasta",
+                "Chicken Pasta",
                 "Dinner",
-                "Pasta with creamy sauce",
-                "Pasta, cream, garlic, parmesan",
-                "Boil the pasta, prepare the sauce and mix."
+                "Pasta with cooked chicken",
+                "Pasta, cheese, garlic, parmesan, chopped chicken.",
+                "Boil the pasta, prepare the chopped chicken with sauce and mix. Add cheese top it off."
             )
         )
 
