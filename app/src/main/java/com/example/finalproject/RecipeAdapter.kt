@@ -37,6 +37,17 @@ class RecipeAdapter(
         holder.binding.recipeName.text = recipe.name
         holder.binding.recipeCategory.text = recipe.category
 
+        // Rotate through the three recipe card backgrounds
+        val cardBackgrounds = listOf(
+            R.drawable.recipe_card_1,
+            R.drawable.recipe_card_2,
+            R.drawable.recipe_card_3
+        )
+
+        holder.binding.root.setBackgroundResource(
+            cardBackgrounds[position % cardBackgrounds.size]
+        )
+
         holder.binding.root.setOnClickListener {
             onItemClick(recipe)
         }
