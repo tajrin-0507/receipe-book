@@ -6,16 +6,16 @@
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_margin="10dp"
+    android:layout_margin="5dp"
     android:background="@drawable/recipe_card_3"
     android:padding="20dp">
 
     <!-- Displays the name of the recipe on the card -->
     <TextView
         android:id="@+id/recipeName"
-        android:layout_width="175dp"
-        android:layout_height="33dp"
-        android:layout_marginStart="60dp"
+        android:layout_width="209dp"
+        android:layout_height="40dp"
+        android:layout_marginStart="142dp"
         android:layout_marginEnd="30dp"
         android:layout_marginBottom="4dp"
         android:fontFamily="@font/almendra_sc"
@@ -26,17 +26,15 @@
         android:textStyle="bold"
         app:layout_constraintBottom_toTopOf="@+id/recipeCategory"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.792"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
     <!-- Displays the recipe category underneath the recipe name -->
     <TextView
         android:id="@+id/recipeCategory"
-        android:layout_width="86dp"
-        android:layout_height="28dp"
-        android:layout_marginStart="140dp"
-        android:layout_marginEnd="165dp"
+        android:layout_width="100dp"
+        android:layout_height="30dp"
+        android:layout_marginEnd="108dp"
         android:fontFamily="@font/bellefair"
         android:text="Category"
         android:textAlignment="viewStart"
@@ -44,8 +42,6 @@
         android:textSize="18sp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.387"
-        app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/recipeName"
         app:layout_constraintVertical_bias="1.0" />
 
