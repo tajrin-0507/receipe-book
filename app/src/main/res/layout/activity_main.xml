@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!-- Main layout for the home screen with a cookbook background -->
 <androidx.constraintlayout.widget.ConstraintLayout
     xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
@@ -8,6 +10,7 @@
     android:background="@drawable/recipe_book_title_page"
     tools:context=".MainActivity">
 
+    <!-- Displays the application title -->
     <TextView
         android:id="@+id/titleText"
         android:layout_width="wrap_content"
@@ -23,6 +26,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent" />
 
+    <!-- Displays a brief description of the application -->
     <TextView
         android:id="@+id/subtitleText"
         android:layout_width="0dp"
@@ -38,6 +42,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintEnd_toEndOf="parent" />
 
+    <!-- Displays the saved recipes in a scrollable list -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/recyclerView"
         android:layout_width="0dp"
@@ -52,6 +57,7 @@
         app:layout_constraintEnd_toEndOf="parent"
         tools:listitem="@layout/recipe_item" />
 
+    <!-- Button that opens the Add Recipe activity -->
     <Button
         android:id="@+id/addRecipeButton"
         android:layout_width="209dp"

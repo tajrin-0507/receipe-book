@@ -1,7 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
+
+<!-- Defines application configuration and registers its activities -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools">
 
+    <!-- Defines application's name, icon, theme and backup settings -->
     <application
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
@@ -12,19 +15,23 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.FinalProject">
 
+        <!-- Registers the activity that displays recipe details -->
         <activity
             android:name=".RecipeDetailActivity"
             android:exported="false" />
 
+        <!-- Registers the activity that allows users to add new recipes -->
         <activity
             android:name=".AddRecipeActivity"
             android:exported="false" />
 
+        <!-- Registers the main activity that displays the recipe list -->
         <activity
             android:name=".MainActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
 
+            <!-- Specifies MainActivity as the first screen when the app launches -->
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
@@ -32,6 +39,7 @@
 
         </activity>
 
+        <!-- Specifies the fonts to preload for the application -->
         <meta-data
             android:name="preloaded_fonts"
             android:resource="@array/preloaded_fonts" />

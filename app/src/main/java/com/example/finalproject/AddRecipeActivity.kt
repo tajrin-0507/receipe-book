@@ -17,6 +17,11 @@ class AddRecipeActivity : AppCompatActivity() {
         binding = ActivityAddRecipeBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
+        // Returns to the home screen without saving a recipe
+        binding.backButton.setOnClickListener {
+            finish()
+        }
+
         binding.saveRecipeButton.setOnClickListener {
             saveRecipe()
         }
